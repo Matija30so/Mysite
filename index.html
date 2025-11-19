@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="hr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Int-Tech Services j.d.o.o.</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #003300; 
+            color: #e6ffe6;
+            font-size: 22px;
+        }
+        nav {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            background: #004d00;
+            padding: 20px;
+            display: flex;
+            justify-content: center;
+            gap: 40px;
+            z-index: 1000;
+        }
+        nav a {
+            color: #ccffcc;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 22px;
+        }
+        section {
+            padding: 100px 80px;
+        }
+        .full-screen {
+            height: 100vh;
+            background-size: cover;
+            background-position: center;
+            position: relative;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            color: white;
+        }
+        .dark-overlay {
+            background: rgba(0,0,0,0.6);
+            position: absolute;
+            top:0; left:0; width:100%; height:100%;
+        }
+        .content {
+            position: relative;
+            z-index: 2;
+            max-width: 900px;
+        }
+        h1, h2 {
+            color: #ccffcc;
+            font-size: 48px;
+            margin-bottom: 20px;
+        }
+        h1.company-title {
+            font-family: "Times New Roman", serif;
+            font-weight: bold;
+            font-size: 60px;
+        }
+        img.right-img {
+            width: 45%;
+            float: right;
+            margin-left: 40px;
+            border-radius: 8px;
+        }
+        .service-block, .advantage-block, .process-step {
+            margin-bottom: 40px;
+        }
+        .contact-section {
+            height: 100vh;
+            background-size: cover;
+            background-position: center;
+            position: relative;
+            color: white;
+        }
+        .contact-form {
+            margin-top: 40px;
+            max-width: 600px;
+        }
+        input, textarea {
+            width: 100%;
+            padding: 15px;
+            margin-bottom: 20px;
+            border: none;
+            border-radius: 6px;
+            font-size: 20px;
+        }
+        button {
+            padding: 15px 30px;
+            border: none;
+            background: #00aa00;
+            color: white;
+            font-size: 22px;
+            border-radius: 6px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+<nav>
+    <a href="#hero">Početna</a>
+    <a href="#about">O nama</a>
+    <a href="#services">Usluge</a>
+    <a href="#advantages">Prednosti</a>
+    <a href="#process">Proces</a>
+    <a href="#contact">Kontakt</a>
+    <a href="#form">Upit</a>
+</nav>
+
+<!-- HERO -->
+<section id="hero" class="full-screen" style="background-image: url('https://images.unsplash.com/photo-1572521165329-b197f9ea3da6?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0');">
+    <div class="dark-overlay"></div>
+    <div class="content">
+        <h1 class="company-title">Int-Tech Services j.d.o.o.</h1>
+        <h2>Strateške poslovne odluke i napredna tehnološka podrška za tvrtke koje žele rasti. Pomažemo organizacijama da optimiziraju interne procese, uvedu moderne IT sustave i izgrade održivu poslovnu strukturu.</h2>
+    </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+    <h2>🌿 Tko smo mi – Vaš most između poslovanja i tehnologije</h2>
+    <img src="https://images.unsplash.com/photo-1572521165329-b197f9ea3da6?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0" class="right-img">
+    <p>
+        Int-Tech Services j.d.o.o. specijalizirana je konzultantska tvrtka koja pomaže malim i srednjim poduzećima u planiranju, digitalnoj transformaciji i optimizaciji poslovanja. 
+        Naš tim kombinira iskustvo iz menadžmenta, operativnih procesa i IT infrastrukture kako bismo pronašli rješenja koja imaju stvaran učinak. 
+        Fokusiramo se na stvaranje jasnih strategija koje poboljšavaju učinkovitost, stabilnost i profitabilnost poslovanja. 
+        Uz to osiguravamo kontinuiranu tehničku podršku, implementaciju novih sustava te stručno savjetovanje u svim fazama rasta. 
+        Naš cilj je omogućiti poduzećima da rade pametnije, brže i sigurnije, koristeći suvremene tehnologije i provjerene poslovne metode.
+    </p>
+</section>
+
+<!-- SERVICES -->
+<section id="services" class="full-screen" style="background-image: url('https://images.unsplash.com/photo-1572521165329-b197f9ea3da6?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0');">
+    <div class="dark-overlay"></div>
+    <div class="content">
+        <h2>🌱 Naše ključne usluge</h2>
+
+        <div class="service-block">
+            <h3>1. Management Consulting</h3>
+            <p>Analiziramo trenutnu strukturu vašeg poslovanja i oblikujemo strategije koje povećavaju učinkovitost i stabilnost. Fokusiramo se na dugoročno planiranje, optimizaciju resursa i unaprjeđenje organizacijskih procesa.</p>
+        </div>
+
+        <div class="service-block">
+            <h3>2. Poslovno Savjetovanje</h3>
+            <p>Pomažemo tvrtkama u donošenju informiranih odluka, razvoju poslovnih modela i unapređenju operativnog rada. Naša rješenja temelje se na analizi tržišta, internim kapacitetima i financijskim mogućnostima.</p>
+        </div>
+
+        <div class="service-block">
+            <h3>3. IT Podrška i Integracija Sustava</h3>
+            <p>Osiguravamo tehničku podršku, implementaciju digitalnih alata i sigurnosnih rješenja. Pomažemo u uvođenju modernih sustava koji ubrzavaju rad, smanjuju rizike i povećavaju tehnološku spremnost poduzeća.</p>
+        </div>
+    </div>
+</section>
+
+<!-- ADVANTAGES -->
+<section id="advantages">
+    <h2>🌿 Zašto odabrati upravo nas</h2>
+
+    <div class="advantage-block">
+        <h3>✔ Individualni pristup</h3>
+        <p>Svako poduzeće ima svoje specifične izazove. Naše preporuke temelje se na detaljnoj analizi i personaliziranom pristupu.</p>
+    </div>
+
+    <div class="advantage-block">
+        <h3>✔ Spoj poslovnog i tehnološkog znanja</h3>
+        <p>Kombiniramo široko poslovno iskustvo s dubokim IT znanjem, što nam omogućava da pronađemo praktična, brza i učinkovita rješenja.</p>
+    </div>
+
+    <div class="advantage-block">
+        <h3>✔ Dugoročna suradnja</h3>
+        <p>Ne nudimo jednokratna rješenja – gradimo partnerski odnos te pratimo rast i potrebe vašeg poslovanja kroz vrijeme.</p>
+    </div>
+</section>
+
+<!-- PROCESS -->
+<section id="process">
+    <h2>🌱 Kako izgleda naša suradnja</h2>
+
+    <div class="process-step">
+        <h3>1. Analiza i dijagnostika</h3>
+        <p>Detaljno proučavamo trenutno stanje poslovanja, postojeće procese i tehnološke potrebe.</p>
+    </div>
+
+    <div class="process-step">
+        <h3>2. Planiranje i rješenja</h3>
+        <p>Kreiramo jasan plan s preporukama, prioritetima i konkretnim koracima koji vode prema unapređenju.</p>
+    </div>
+
+    <div class="process-step">
+        <h3>3. Implementacija i podrška</h3>
+        <p>Provodimo dogovorene mjere, uvodimo sustave te nudimo teknu i poslovnu podršku kroz cijeli proces.</p>
+    </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="contact-section" style="background-image: url('https://images.unsplash.com/photo-1572521165329-b197f9ea3da6?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0');">
+    <div class="dark-overlay"></div>
+    <div class="content">
+        <h2>🌿 Kontaktirajte nas</h2>
+        <p>Slobodno nam se obratite putem e-pošte za sva pitanja, suradnje ili dodatne informacije. Naš tim će vam se javiti u najkraćem mogućem roku i pružiti sve potrebne detalje. Vaš rast i sigurnost naš su prioritet.</p>
+        <p><strong>Email:</strong> info@int-tech.services</p>
+        <p><strong>Adresa:</strong> Dol Klanjecki 36, 49290 Dol Klanjecki</p>
+    </div>
+</section>
+
+<!-- CONTACT FORM -->
+<section id="form">
+    <h2>🌱 Pošaljite nam upit</h2>
+    <p>Rado ćemo vas kontaktirati i pružiti informacije koje su vam potrebne. Ispunite kratki obrazac ispod.</p>
+
+    <div class="contact-form">
+        <input type="text" placeholder="Vaše ime">
+        <input type="email" placeholder="Vaša e-pošta">
+        <textarea rows="5" placeholder="Vaša poruka"></textarea>
+        <button>Pošalji</button>
+    </div>
+</section>
+
+</body>
+</html>
